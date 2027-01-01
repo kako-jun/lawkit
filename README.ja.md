@@ -11,6 +11,10 @@
   <a href="https://nostalgic.llll-ll.com/yokoso"><img src="https://api.nostalgic.llll-ll.com/yokoso?action=get&id=github-2c29ec17&format=image" alt="Welcome" align="middle"></a>
 </p>
 
+<p>
+  <a href="https://idle-agent-hub.llll-ll.com/"><img src="https://idle-agent-hub.llll-ll.com/badge/navy.webp" width="160" alt="Spare tokens? (idle-agent-hub)"></a>
+</p>
+
 統計法則分析ツールキット。ベンフォードの法則、パレートの法則、ジップの法則、正規分布、ポアソン分布でデータを分析。異常検知とデータ品質評価に。
 
 ## インストール
@@ -205,6 +209,19 @@ lawkit validate data.csv --cross-validation
 - [CLI仕様書](docs/specs/cli.md)
 - [Core API仕様書](docs/specs/core.md)
 
+## コントリビューション
+
+Issue とプルリクエストを歓迎します。コントリビューションは MIT License の下で提供されます。
+
+## 作者
+
+kako-jun
+
+- https://llll-ll.com
+- https://github.com/kako-jun
+
 ## ライセンス
 
-MIT
+[MIT](LICENSE)
+
+第三者の素材（コード・フォント・画像・データ）には、それぞれのライセンスが適用されます。

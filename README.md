@@ -11,6 +11,10 @@
   <a href="https://nostalgic.llll-ll.com/yokoso"><img src="https://api.nostalgic.llll-ll.com/yokoso?action=get&id=github-2c29ec17&format=image" alt="Welcome" align="middle"></a>
 </p>
 
+<p>
+  <a href="https://idle-agent-hub.llll-ll.com/"><img src="https://idle-agent-hub.llll-ll.com/badge/navy.webp" width="160" alt="Spare tokens? (idle-agent-hub)"></a>
+</p>
+
 Statistical law analysis toolkit. Analyze data for Benford's law, Pareto principle, Zipf's law, Normal and Poisson distributions. Detect anomalies and assess data quality.
 
 ## Installation
@@ -205,6 +209,19 @@ See [lawkit-cli/tests/cmd/](lawkit-cli/tests/cmd/) for executable examples:
 - [CLI Specification](docs/specs/cli.md)
 - [Core API Specification](docs/specs/core.md)
 
+## Contributing
+
+Issues and pull requests are welcome. Contributions are under the MIT License.
+
+## Author
+
+kako-jun
+
+- https://llll-ll.com
+- https://github.com/kako-jun
+
 ## License
 
-MIT
+[MIT](LICENSE)
+
+Third-party materials (code, fonts, images, data) remain under their own licenses.
