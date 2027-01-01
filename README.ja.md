@@ -6,6 +6,11 @@
 [![Crates.io](https://img.shields.io/crates/v/lawkit.svg)](https://crates.io/crates/lawkit)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
+<p>
+  <a href="https://nostalgic.llll-ll.com"><img src="https://api.nostalgic.llll-ll.com/visit?action=increment&id=github-2c29ec17&format=image&theme=github" alt="Visitors" align="middle"></a>
+  <a href="https://nostalgic.llll-ll.com/yokoso"><img src="https://api.nostalgic.llll-ll.com/yokoso?action=get&id=github-8c5812e3&format=image" alt="Welcome" align="middle"></a>
+</p>
+
 統計法則分析ツールキット。ベンフォードの法則、パレートの法則、ジップの法則、正規分布、ポアソン分布でデータを分析。異常検知とデータ品質評価に。
 
 ## インストール
